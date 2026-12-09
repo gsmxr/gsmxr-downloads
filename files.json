@@ -1,7 +1,13 @@
 {
-  "synced_at": "2026-12-08T23:08:34.877347+00:00",
-  "count": 38,
+  "synced_at": "2026-12-09T05:38:01.407868+00:00",
+  "count": 39,
   "files": [
+    {
+      "name": "RMX_OTP_V10.zip",
+      "size": 50940349,
+      "updated_at": "2026-12-09T05:37:14Z",
+      "download_count": 0
+    },
     {
       "name": "RMX_OTP_REALME_TOOL_NEW_V6.zip",
       "size": 111298247,
@@ -126,7 +132,7 @@
       "name": "RMX-OTP-V6.zip",
       "size": 17495117,
       "updated_at": "2026-10-10T06:44:28Z",
-      "download_count": 163
+      "download_count": 164
     },
     {
       "name": "RMX-OTP-V6.2.1.zip",
